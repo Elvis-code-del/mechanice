@@ -1,0 +1,116 @@
+:root {
+    --black: #191a1b;
+    --light : #c7c3c3;
+    --light-bg: #dfd7d7;
+}    
+h1{color: black;(245, 246 ,249)}
+h1{text-align: center;}
+h1{text-decoration: underline;}
+
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--light-bg);
+    background-image: -moz-linear-gradient(to right, dark black ,navy);
+}
+
+header {
+    background-color: var(dark --black);
+    color: black;
+    text-align: center;
+    padding: 40px 10px;
+}
+
+header h1{
+    font-size: xx-large;
+    margin-bottom: 20px;
+}
+
+header p {
+    font-size: large;
+}
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.container h2{color: antiquewhite(252, 252, 252);
+    text-decoration: wavy;
+    text-align: center;
+    font-size: small;
+    color: aquamarine;
+    margin-bottom: 30px;
+}    
+.Chrysler 300 srt hellcat{display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    max-height: 0.90%;
+    width: auto;
+    height: auto;
+    object-fit: cover;
+    justify-content: space-around;
+    align-items: center;    
+
+}
+
+
+.car-card {
+   background-color: rgb(68, 66, 66);
+   padding: 30px;
+   margin-bottom: 20px;
+   border-radius: 10px;
+   border-left: 5px solid var(--midnight-blue);
+   box-shadow: 0 4px 10px rgba(10, 10, 10, 0.1); 
+   text-decoration: dotted;
+}
+
+.car-card h3 {
+    color: var(--black);
+    font-size: medium;
+    margin-bottom: 10px;
+    text-decoration: dotted;
+}
+
+.car-card p {
+    font-size: small;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.car-card{
+    transition: all 0.2s ease;
+}
+
+.car-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+footer {
+    background-color: grey;
+    color: black;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+head{text-align: center;
+      padding: 30px 20px;
+      margin-top: 40px;
+
+}
+
+
+
+
+    
